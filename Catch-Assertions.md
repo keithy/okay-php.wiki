@@ -12,4 +12,6 @@ try {
     return true;
 }
 ini_set('assert.exception', 0);
+
+assert( $caught );
 ```
