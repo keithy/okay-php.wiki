@@ -1,17 +1,17 @@
 ```
-ini_set('assert.exception', 1);
-
+ok\asserts(false);
 try {
     $caught = false;
     
-    $log[] = "hello";    
+    assert(false);    
     
 } catch (AssertionError $ex) {
     $caught = true;
     
     return true;
 }
-ini_set('assert.exception', 0);
+ok\asserts(true);
 
 assert( $caught );
+
 ```
