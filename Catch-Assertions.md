@@ -6,7 +6,7 @@ try {
     
     $log[] = "hello";    
     
-} catch (Exception | AssertionError $ex) {
+} catch (AssertionError $ex) {
     $caught = true;
     
     return true;
